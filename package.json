@@ -15,15 +15,15 @@
     "email": "email dev --dir src/emails --port 3001"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.7",
+    "@astrojs/sitemap": "^3.7.8",
     "@astrojs/vercel": "^11.0.22",
     "@tailwindcss/vite": "^4.3.5",
     "@vercel/analytics": "^2.0.1",
-    "astro": "^7.4.14",
+    "astro": "^7.5.2",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-email": "^6.11.19",
-    "resend": "^6.43.0",
+    "react-email": "^6.11.20",
+    "resend": "^6.45.0",
     "tailwindcss": "^4.3.3"
   },
   "allowScripts": {
@@ -31,7 +31,7 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "typescript": "^6.0.3"
   }
 }
